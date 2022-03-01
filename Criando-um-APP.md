@@ -3,10 +3,12 @@
 O App são funções específicas dentro do sistema, a idéia é que ele se resolva sozinho dentro do smartCrud.
 
 ## Criando um APP novo
-1. Desenhar tabelas do banco de dados
+1. Pensa/Desenhar tabelas do banco de dados
 2. Criar tabelas no banco de dados
 3. Criar pasta na aplicação com estrutura padrão
-4. Configurar 
+4. Criar HTML do form-base.php
+5. Configurar datatables dashboard.php
+6. Configurar menu json
 
 ### Estrutura de Pasta padrão
     .
